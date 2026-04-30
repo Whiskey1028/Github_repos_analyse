@@ -19,3 +19,23 @@
 - `SECURITY.md`: 存在
 - `.github/workflows`: 存在
 
+## 本地仓库深度证据（clone + git）
+
+- 最新提交：`2026-04-29T19:51:52-07:00 723cfd88d fix: add missing byoc-json-render deps to mastra showcase (#4453)`
+- `git fetch --deepen=2000` 后统计：
+  - 近 90 天提交数：`3979`
+  - 近 30 天提交数：`3420`
+- Tag 总量：`1387`
+
+## 工程化信号（本地）
+
+- `.github/workflows` 文件数：`26`
+- `.github` 下存在：`CODEOWNERS`、`ISSUE_TEMPLATE`、`PULL_REQUEST_TEMPLATE.md`
+- README 快速接入命令：
+  - `npx copilotkit@latest create -f <framework>`
+  - `npx copilotkit@latest init`
+- 测试信号（仓内可见）：
+  - `showcase/tests/playwright.config.ts`
+  - `showcase/shell-dashboard/vitest.config.ts`
+  - 多个 `tests/`、`e2e/`、Python tests 目录
+

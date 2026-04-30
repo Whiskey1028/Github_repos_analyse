@@ -1,17 +1,12 @@
-# mattpocock/skills — 下一步行动计划
-
-> 这里填的是“把研究固化到可用决策”的动作，不是学习泛泛总结。
+# 下一步行动清单
 
 ## P0（必须）
-
-- 用 `github-repo-evaluator` 补齐活跃度/质量/社区/文档的分数与关键证据
-- 给出最终：S/A/B/C + 是否建议采用（用于学习/工作流 vs 不建议当依赖）
-- 把证据要点从报告复制进 `10_evidence/gh_outputs.md`
+- 在目标仓库完成一次完整闭环：`/setup-matt-pocock-skills` -> `/grill-with-docs` -> `/to-issues` -> `/tdd`
+- 固化 issue tracker 与 triage labels，避免命令行为漂移
 
 ## P1（建议）
-
-- 若你要把它融入工程流程：补齐“你的仓库如何使用这些 skill”的落地清单（例如先 `/setup-matt-pocock-skills`，再固定用 `/tdd`/`/diagnose`）
+- 为高风险命令加 guardrails（尤其 git 相关动作）
+- 沉淀内部“可复用命令组合模板”（按场景预设）
 
 ## P2（可选）
-
-- 把你在使用过程中遇到的“失败模式/改进建议”记录到 `99_notes.md`
+- 定期回顾使用失败模式并更新 `CONTEXT.md` 与团队约定

@@ -32,8 +32,13 @@
 **路径 A：最快本地跑通**
 
 ```bash
+python3.11 -m venv myenv 
+source ~/myenv/bin/activate
 pip install skyvern
 skyvern quickstart
+
+# 推出虚拟环境
+deactivate
 ```
 
 启动后访问 `http://localhost:8080`。
